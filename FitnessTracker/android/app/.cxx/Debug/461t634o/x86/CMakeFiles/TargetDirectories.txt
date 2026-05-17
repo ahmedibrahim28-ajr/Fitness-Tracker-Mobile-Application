@@ -1,0 +1,2 @@
+C:/Users/marob/AndroidStudioProjects/FitnessTracker/android/app/.cxx/Debug/461t634o/x86/CMakeFiles/edit_cache.dir
+C:/Users/marob/AndroidStudioProjects/FitnessTracker/android/app/.cxx/Debug/461t634o/x86/CMakeFiles/rebuild_cache.dir

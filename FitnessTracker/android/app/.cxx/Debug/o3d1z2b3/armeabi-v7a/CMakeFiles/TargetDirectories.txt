@@ -1,0 +1,2 @@
+C:/Users/loq/Documents/FitnessTracker/FitnessTracker/android/app/.cxx/Debug/o3d1z2b3/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/loq/Documents/FitnessTracker/FitnessTracker/android/app/.cxx/Debug/o3d1z2b3/armeabi-v7a/CMakeFiles/rebuild_cache.dir
